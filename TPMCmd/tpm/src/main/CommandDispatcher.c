@@ -10,7 +10,7 @@ typedef TPM_RC(FlagFunction)(void* target, BYTE** buffer, INT32* size, BOOL flag
 
 typedef FlagFunction* UNMARSHAL_t;
 
-typedef INT16(MarshalFunction)(void* source, BYTE** buffer, INT32* size);
+typedef UINT16(MarshalFunction)(void* source, BYTE** buffer, INT32* size);
 typedef MarshalFunction* MARSHAL_t;
 
 typedef TPM_RC(COMMAND_NO_ARGS)(void);
